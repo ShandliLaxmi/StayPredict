@@ -1,0 +1,431 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StayPredict | Predict Cancellation</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+
+    <nav class="navbar">
+
+        <h2 class="logo">StayPredict.</h2>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="predict.html">Predict</a>
+            <a href="how-it-works.html">How It Works</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+    </nav>
+
+
+    <!-- Prediction Form Section -->
+
+    <section class="form-section">
+
+        <div class="form-heading">
+
+            <p class="tagline">MACHINE LEARNING POWERED</p>
+
+            <h1>Hotel Booking Details</h1>
+
+            <p>
+                Enter the booking information to predict
+                the likelihood of cancellation.
+            </p>
+
+        </div>
+
+
+        <form id="bookingForm">
+
+            <!-- Hotel Information -->
+
+            <h3>Hotel Information</h3>
+
+            <div class="form-grid">
+
+                <div class="form-group">
+
+                    <label>Hotel Type</label>
+
+                    <select name="hotel" required>
+                        <option value="City Hotel">City Hotel</option>
+                        <option value="Resort Hotel">Resort Hotel</option>
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Lead Time (days)</label>
+
+                    <input type="number" name="lead_time"
+                        min="0" required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Arrival Year</label>
+
+                    <input type="number" name="arrival_date_year"
+                        value="2017" required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Arrival Month</label>
+
+                    <select name="arrival_date_month" required>
+                        <option>January</option>
+                        <option>February</option>
+                        <option>March</option>
+                        <option>April</option>
+                        <option>May</option>
+                        <option>June</option>
+                        <option>July</option>
+                        <option>August</option>
+                        <option>September</option>
+                        <option>October</option>
+                        <option>November</option>
+                        <option>December</option>
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Arrival Week Number</label>
+
+                    <input type="number" name="arrival_date_week_number"
+                        min="1" max="53" required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Arrival Day</label>
+
+                    <input type="number" name="arrival_date_day_of_month"
+                        min="1" max="31" required>
+
+                </div>
+
+            </div>
+
+
+            <!-- Guest Information -->
+
+            <h3>Guest Information</h3>
+
+            <div class="form-grid">
+
+                <div class="form-group">
+
+                    <label>Adults</label>
+
+                    <input type="number" name="adults"
+                        min="0" required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Children</label>
+
+                    <input type="number" name="children"
+                        min="0" value="0" required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Babies</label>
+
+                    <input type="number" name="babies"
+                        min="0" value="0" required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Meal Plan</label>
+
+                    <select name="meal" required>
+                        <option value="BB">Bed & Breakfast</option>
+                        <option value="HB">Half Board</option>
+                        <option value="FB">Full Board</option>
+                        <option value="SC">Self Catering</option>
+                        <option value="Undefined">Undefined</option>
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Country Code</label>
+
+                    <input type="text" name="country"
+                        value="PRT" required>
+
+                </div>
+
+            </div>
+
+
+            <!-- Booking Information -->
+
+            <h3>Booking Information</h3>
+
+            <div class="form-grid">
+
+                <div class="form-group">
+
+                    <label>Market Segment</label>
+
+                    <select name="market_segment" required>
+                        <option>Online TA</option>
+                        <option>Offline TA/TO</option>
+                        <option>Direct</option>
+                        <option>Corporate</option>
+                        <option>Groups</option>
+                        <option>Complementary</option>
+                        <option>Aviation</option>
+                        <option>Undefined</option>
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Distribution Channel</label>
+
+                    <select name="distribution_channel" required>
+                        <option>TA/TO</option>
+                        <option>Direct</option>
+                        <option>Corporate</option>
+                        <option>GDS</option>
+                        <option>Undefined</option>
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Repeated Guest?</label>
+
+                    <select name="is_repeated_guest" required>
+                        <option value="0">No</option>
+                        <option value="1">Yes</option>
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Previous Cancellations</label>
+
+                    <input type="number" name="previous_cancellations"
+                        min="0" value="0" required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Previous Bookings Not Cancelled</label>
+
+                    <input type="number" name="previous_bookings_not_canceled"
+                        min="0" value="0" required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Reserved Room Type</label>
+
+                    <input type="text" name="reserved_room_type"
+                        value="A" required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Assigned Room Type</label>
+
+                    <input type="text" name="assigned_room_type"
+                        value="A" required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Booking Changes</label>
+
+                    <input type="number" name="booking_changes"
+                        min="0" value="0" required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Deposit Type</label>
+
+                    <select name="deposit_type" required>
+                        <option>No Deposit</option>
+                        <option>Non Refund</option>
+                        <option>Refundable</option>
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Days in Waiting List</label>
+
+                    <input type="number" name="days_in_waiting_list"
+                        min="0" value="0" required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Customer Type</label>
+
+                    <select name="customer_type" required>
+                        <option>Transient</option>
+                        <option>Transient-Party</option>
+                        <option>Contract</option>
+                        <option>Group</option>
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Average Daily Rate (ADR)</label>
+
+                    <input type="number" name="adr"
+                        min="0" step="any" required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Required Parking Spaces</label>
+
+                    <input type="number" name="required_car_parking_spaces"
+                        min="0" value="0" required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Special Requests</label>
+
+                    <input type="number" name="total_of_special_requests"
+                        min="0" value="0" required>
+
+                </div>
+
+            </div>
+
+
+            <!-- Stay Duration -->
+
+            <h3>Stay Duration</h3>
+
+            <div class="form-grid">
+
+                <div class="form-group">
+
+                    <label>Weekend Nights</label>
+
+                    <input type="number" name="stays_in_weekend_nights"
+                        min="0" value="0" required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Weekday Nights</label>
+
+                    <input type="number" name="stays_in_week_nights"
+                        min="0" value="0" required>
+
+                </div>
+
+            </div>
+
+
+            <!-- Predict Button -->
+
+            <button type="submit" class="predict-btn">
+                Predict Cancellation
+            </button>
+
+        </form>
+
+
+        <!-- Prediction Result -->
+
+        <div id="result" class="result-box"></div>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer class="footer">
+
+        <h2>StayPredict.</h2>
+
+        <p>Smarter Predictions. Better Decisions.</p>
+
+        <p>© 2026 StayPredict. All rights reserved.</p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

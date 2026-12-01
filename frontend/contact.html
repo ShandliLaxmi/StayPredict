@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | StayPredict</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">StayPredict</div>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="predict.html">Predict</a>
+            <a href="how-it-works.html">How It Works</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <section class="contact-hero">
+        <h1>Get in Touch</h1>
+        <p>Have questions or suggestions? We'd love to hear from you.</p>
+    </section>
+
+    <section class="contact-section">
+
+        <div class="contact-info">
+            <h2>Let's Connect</h2>
+            <p>
+                StayPredict is a machine learning project designed
+                to help understand hotel booking cancellations.
+            </p>
+
+            <div class="info-item">
+                <h3>Project</h3>
+                <p>Hotel Booking Cancellation Prediction</p>
+            </div>
+
+            <div class="info-item">
+                <h3>Technology</h3>
+                <p>Python, Machine Learning, Flask and JavaScript</p>
+            </div>
+        </div>
+
+        <div class="contact-form-container">
+            <h2>Send Us a Message</h2>
+
+            <form id="contactForm">
+
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name"
+                       placeholder="Enter your name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your email" required>
+
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject"
+                       placeholder="Enter subject" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message"
+                          placeholder="Write your message..."
+                          rows="5" required></textarea>
+
+                <button type="submit" class="primary-btn">
+                    Send Message
+                </button>
+
+                <p id="contactResult"></p>
+
+            </form>
+        </div>
+
+    </section>
+
+    <footer class="footer">
+        <p>© 2026 StayPredict | Hotel Booking Cancellation Prediction</p>
+    </footer>
+
+    <script src="contact.js"></script>
+
+</body>
+</html>

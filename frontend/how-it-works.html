@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How It Works | StayPredict</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">StayPredict</div>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="predict.html">Predict</a>
+            <a href="how-it-works.html">How It Works</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <section class="workflow-hero">
+        <h1>How StayPredict Works</h1>
+        <p>
+            Understand how machine learning helps predict
+            hotel booking cancellations.
+        </p>
+    </section>
+
+    <section class="workflow-section">
+        <h2>Our Prediction Process</h2>
+        <p class="section-description">
+            StayPredict follows a machine learning workflow
+            to analyze booking details and generate predictions.
+        </p>
+
+        <div class="workflow-container">
+
+            <div class="workflow-card">
+                <div class="step-number">01</div>
+                <h3>Data Collection</h3>
+                <p>
+                    We use a hotel booking dataset containing
+                    information about reservations, guests,
+                    booking channels and previous cancellations.
+                </p>
+            </div>
+
+            <div class="workflow-card">
+                <div class="step-number">02</div>
+                <h3>Data Preprocessing</h3>
+                <p>
+                    The data is prepared for machine learning.
+                    Missing values and categorical features
+                    are handled through preprocessing.
+                </p>
+            </div>
+
+            <div class="workflow-card">
+                <div class="step-number">03</div>
+                <h3>Feature Engineering</h3>
+                <p>
+                    Additional features such as total nights
+                    and total guests are calculated from
+                    the booking information.
+                </p>
+            </div>
+
+            <div class="workflow-card">
+                <div class="step-number">04</div>
+                <h3>Model Training</h3>
+                <p>
+                    A Random Forest classification model is
+                    trained to identify patterns associated
+                    with hotel booking cancellations.
+                </p>
+            </div>
+
+            <div class="workflow-card">
+                <div class="step-number">05</div>
+                <h3>Prediction</h3>
+                <p>
+                    The trained model analyzes new booking
+                    details and estimates the probability
+                    of cancellation.
+                </p>
+            </div>
+
+            <div class="workflow-card">
+                <div class="step-number">06</div>
+                <h3>Result Generation</h3>
+                <p>
+                    The estimated probability is compared
+                    with a selected decision threshold to
+                    classify the booking.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="workflow-cta">
+        <h2>Ready to Try It?</h2>
+        <p>Enter booking details and get a cancellation prediction.</p>
+        <a href="predict.html" class="primary-btn">Make a Prediction</a>
+    </section>
+
+    <footer class="footer">
+        <p>© 2026 StayPredict | Hotel Booking Cancellation Prediction</p>
+    </footer>
+
+</body>
+</html>
